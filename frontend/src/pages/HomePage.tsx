@@ -2,11 +2,14 @@ import React from "react"
 import '../styles/home.css'
 import NavBar from '../components/NavBar'
 
+// TODO: make accessible with aria labels and whatnot --> check contrast + web dev guidelines
+
 const HomePage: React.FC = () => {
   return (
     <div>
       <NavBar />
 
+      {/* TODO: I want to make this resemble a polaroid photograph */}
       <div
         style={{
           display: "flex",
@@ -21,18 +24,16 @@ const HomePage: React.FC = () => {
         />
 
         <div className="pageText">
+          {/* TODO: import my own font into this (figure that out?) */}
           <blockquote>
             <b>
-              <u>ABOUT ME</u>
+              <h2>Hi, I'm Yuyuan!</h2>
             </b>
           </blockquote>
 
+          {/* TODO: make text slide in like powerpoint animations */}
           <blockquote>
-            ╰┈➤ Hello! My name is Yuyuan Huang and I'm a student at Brown
-            University.
-            <br />
-            ╰┈➤ Sc.B in Computer Science; B.A in International and Public Affairs (Public Policy Track)
-            <br />
+            I'm a student at Brown University studying Computer Science (Sc.B) and International and Public Affairs (A.B).
           </blockquote>
 
           <blockquote>
@@ -52,7 +53,16 @@ const HomePage: React.FC = () => {
             >
               Brown Global Research and Consulting
             </a>
-            . 
+            . I'm also a researcher in the{" "}
+            <a
+              href="https://jeffhuang.com/hci/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Human-Computer Interaction Lab
+            </a>
+            {" "} under Dr. Jeff Huang and the Sociotechnical Wellbeing Research Lab under
+            Dr. Diana Freed. 
           </blockquote>
 
           <blockquote>
@@ -92,9 +102,7 @@ const HomePage: React.FC = () => {
               software engineering class
             </a>
             , emphasizing safe and sustainable development practices in the CS
-            curriculum at Brown. I'm also a researcher in the Human-Computer Interaction 
-            Lab under Dr. Jeff Huang and the Sociotechnical Wellbeing Research Lab under
-            Dr. Diana Freed. 
+            curriculum at Brown.
           </blockquote>
 
           <blockquote>
@@ -123,7 +131,15 @@ const HomePage: React.FC = () => {
           </blockquote>
 
           <blockquote>
-            For more details on my work experience, check out my resume.
+            For more details on my work experience, check out my{" "} 
+            <a
+              href="/Assets/Documents/Huang_Fullstack_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              resume
+            </a>
+            .
           </blockquote>
 
           <div className="button-container">

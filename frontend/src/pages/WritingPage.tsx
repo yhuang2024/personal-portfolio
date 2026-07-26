@@ -3,6 +3,8 @@ import '../styles/writing.css'
 import FlipBook from '../components/FlipBook'
 import NavBar from '../components/NavBar'
 
+// TODO: figure out how to make a spine?
+
 const WritingPage: React.FC = () => {
   const pages: React.ReactNode[] = [
     (

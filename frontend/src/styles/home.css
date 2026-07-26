@@ -21,6 +21,27 @@ body {
     overflow-x: hidden;
     font-size: 18px;
 }
+
+.pageText h2 {
+  overflow: hidden;
+  border-right: .15em solid #679E6C;
+  white-space: nowrap;
+  margin: 0 auto;
+  animation: 
+    typing 4.3s steps(40, end),
+    blink-caret .75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: #679E6C; }
+}
+
 .pageButton {
     border-radius: 0;
     background-color: rgb(255,255,255);
