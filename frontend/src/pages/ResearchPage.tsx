@@ -7,48 +7,6 @@ const ResearchPage: React.FC = () => {
   const [flippedIndex, setFlippedIndex] = useState<number | null>(null)
   const slides = [
     {
-      title: "Sextortion",
-      content: (
-        <>
-          <blockquote>
-            An analysis of youth-facilitated digital sexual violence and sextortion.
-          </blockquote>
-        </>
-      ),
-    },
-    {
-      title: "Wearables",
-      content: (
-        <>
-          <blockquote>
-            An environment analysis of the privacy and sociological risks of using AI wearables for 
-            adolescent psychosocial support.
-          </blockquote>
-        </>
-      ),
-    },
-    {
-      title: "Lessons From Auditing AI Companions for Older Adults",
-      content: (
-        <>
-          <blockquote>
-            An audit of behavior, privacy, and security concerns in AI companions for older adults.
-          </blockquote>
-        </>
-      ),
-    },
-    {
-      title: "Detect, Don't Treat, Don't Abandon: The Trilemma of AI Chatbots and the Need for Human Handoff",
-      content: (
-        <>
-          <blockquote>
-            An analysis applying product liability and negligence doctrines to the use of AI chatbots
-            in mental health contexts. 
-          </blockquote>
-        </>
-      ),
-    },
-    {
       title: "AI Usage For Therapeutic Support and its Landscape of Accountability",
       content: (
         <>

@@ -2,6 +2,8 @@ import React, { useState } from "react"
 import '../styles/projects.css'
 import NavBar from '../components/NavBar'
 
+// TODO: fix the image things and put them back on the back of the slide (figure out how to display them properly too)
+
 const ProjectsPage: React.FC = () => {
   const [currentIndex, setCurrentIndex] = useState(0)
   const [flippedIndex, setFlippedIndex] = useState<number | null>(null)

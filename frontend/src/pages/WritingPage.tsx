@@ -9,23 +9,23 @@ const WritingPage: React.FC = () => {
   const pages: React.ReactNode[] = [
     (
       <div className="page-panel">
-        <h1 className="index-title">Table of Contents</h1>
-        <h2 className="poetry">Poetry</h2>
-        <h3 className="2022">2022...............................................2</h3>
-        <h3 className="2022">2023................................................3</h3>
-        <h3 className="2022">2024...............................................4</h3>
-        <h3 className="2022">2025................................................5</h3>
-        <h1 className="blank">                                                        </h1>
-        <h2 className="academic">Academic</h2>
-        <h3 className="cs">CS..................................................6</h3>
-        <h3 className="lit">Literature.....................................7</h3>
+        <h1>Table of Contents</h1>
+        <h2>Poetry</h2>
+        <h3>2022...............................................2</h3>
+        <h3>2023................................................3</h3>
+        <h3>2024...............................................4</h3>
+        <h3>2025................................................5</h3>
+        <h1>                                                        </h1>
+        <h2>Academic</h2>
+        <h3>CS..................................................6</h3>
+        <h3>Literature.....................................7</h3>
       </div>
     ),
 
     (
       <div className="page-panel">
-        <h2 className="poetry-title">Poetry</h2>
-        <h3 className="2022-title">2022</h3>
+        <h2>Poetry</h2>
+        <h3>2022</h3>
         <ul>
           <li>
             <a href="https://drive.google.com/file/d/1VZqlF52ObvnDaUgZiLBWUpNDIr-6WVPh/view?usp=sharing" target="_blank" rel="noopener noreferrer">14 memory lane</a>, <em>CHINCHILLA LIT</em> (November)
@@ -39,7 +39,7 @@ const WritingPage: React.FC = () => {
 
     (
       <div className="page-panel">
-        <h3 className="2023-title">2023</h3>
+        <h3>2023</h3>
         <ul>
           <li>
             <a href="https://www.icelollyreview.com/_files/ugd/784684_107b16b1e68f41a39e9e46dda7575a82.pdf" target="_blank" rel="noopener noreferrer">Apex Predator</a>, <em>Ice Lolly Review</em> (January)
@@ -56,7 +56,7 @@ const WritingPage: React.FC = () => {
 
     (
       <div className="page-panel">
-        <h3 className="2024-title">2024</h3>
+        <h3>2024</h3>
         <ul>
           <li>
             <a href="https://www.inflectionism.com/18-yuyuan-huang-smoke-signal" target="_blank" rel="noopener noreferrer">Smoke Signals</a>, <em>Inflectionist Review</em> (February)
@@ -73,7 +73,7 @@ const WritingPage: React.FC = () => {
 
     (
       <div className="page-panel">
-        <h3 className="2025-title">2025</h3>
+        <h3>2025</h3>
         <ul>
           <li>
             <a href="https://www.thimblelitmag.com/2025/01/28/fossil/" target="_blank" rel="noopener noreferrer">Fossil</a>, <em>Thimble Literary Magazine</em> (January)
@@ -84,14 +84,14 @@ const WritingPage: React.FC = () => {
 
     (
       <div className="page-panel">
-        <h2 className="academic-title">Academic</h2>
-        <h3 className="cs-title">Computer Science</h3>
+        <h2>Academic</h2>
+        <h3>Computer Science</h3>
         <ul>
           <li>
             <a href="/Assets/Documents/AI_Accountability_Paper.pdf" target="_blank" rel="noopener noreferrer">AI Usage For Therapeutic Support and its Landscape of Accountability</a> (December 2025)
           </li>
         </ul>
-        <h3 className="lit-title">Literature</h3>
+        <h3>Literature</h3>
         <ul>
           <li>
             <a href="https://docs.google.com/document/d/10mzFSeeb2C0HMVw39HPptAJCWxQa15Y2/edit?usp=sharing&ouid=113381762479866801465&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">The Poetic Politics of Forugh Farrokhzad and Simin Behbahani</a>, <em>Journal of Middle East Studies</em> (December 2023)
@@ -108,7 +108,7 @@ const WritingPage: React.FC = () => {
     <div>
       <NavBar />
 
-      <div id="writing-body">
+      <div>
         <FlipBook pages={pages} />
       </div>
     </div>
