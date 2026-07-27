@@ -202,15 +202,8 @@ const ResearchPage: React.FC = () => {
                         }`}
                         onClick={flipCard}
                       >
-                        {slide.image && (
-                          <img
-                            className="front-image"
-                            src={slide.image}
-                            alt={slide.title}
-                          />
-                        )}
-
-                        <div className="front-content">
+                        
+                      <div className="front-content">
                           <h2>{slide.title}</h2>
                         </div>
                       </div>

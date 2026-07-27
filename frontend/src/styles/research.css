@@ -157,9 +157,10 @@ button.next:hover {
 }
 
 .research-card-front {
-    background: #679e6c;
-    color: white;
     text-align: center;
+    border: 35px solid transparent;
+    border-image: url("/Assets/Images/leaf-border.avif") 50 round;
+    transition: all 0.60s ease;
 }
 
 .research-card-front h2 {
@@ -168,8 +169,17 @@ button.next:hover {
     width: 100%;
     max-width: 85%;
     margin: 0;
-    color: white;
+    color: #333;
     text-align: center;
+}
+
+.research-card-front:hover {
+    background: #679e6c;
+    border-image: url("/Assets/Images/leaf-border.avif") 50 round;
+}
+
+.research-card-front:hover h2 {
+    color: white;
 }
 
 .front-content {
@@ -198,18 +208,6 @@ button.next:hover {
     border-radius: 12px;
     object-fit: cover;
     transition: opacity 0.35s ease;
-}
-
-.research-card-front.has-image:hover .front-image {
-    opacity: 0;
-}
-
-.research-card-front.has-image:not(:hover) .front-content {
-    opacity: 0;
-}
-
-.research-card-front.has-image:hover .front-content {
-    opacity: 1;
 }
 
 .research-card-back {
@@ -248,21 +246,6 @@ button.next:hover {
     }
 }
 
-.research-card-front img.front-image {
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    display: block;
-    width: 100%;
-    height: 100%;
-    max-width: none;
-    max-height: none;
-    margin: 0;
-    padding: 0;
-    border-radius: 12px;
-    object-fit: cover;
-}
-
 .research-card-back .button-container {
     align-self: center;
     display: flex;
@@ -281,14 +264,6 @@ button.next:hover {
     display: block;
     flex: 0 0 auto;
     margin: 0;
-}
-
-.research-card-front {
-    pointer-events: auto;
-}
-
-.research-card-back {
-    pointer-events: none;
 }
 
 .research-card.is-flipped .research-card-front {
