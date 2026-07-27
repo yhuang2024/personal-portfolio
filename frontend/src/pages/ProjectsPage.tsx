@@ -2,7 +2,7 @@ import React, { useState } from "react"
 import '../styles/projects.css'
 import NavBar from '../components/NavBar'
 
-// TODO: fix the image things and put them back on the back of the slide (figure out how to display them properly too)
+//TODO: put images back in
 
 const ProjectsPage: React.FC = () => {
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -192,10 +192,10 @@ const ProjectsPage: React.FC = () => {
       title: "Wordle",
       content: (
         <>
-          <div className="image-pair">
+          {/* <div className="image-pair">
             <img src="/Assets/Images/wordle1.png" alt="Wordle Screenshot 1" />
             <img src="/Assets/Images/wordle2.png" alt="Wordle Screenshot 2" />
-          </div>
+          </div> */}
 
           <blockquote>
             Built an interactive JavaFX-based version of Wordle with both human

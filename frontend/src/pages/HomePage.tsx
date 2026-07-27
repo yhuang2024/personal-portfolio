@@ -8,8 +8,6 @@ const HomePage: React.FC = () => {
   return (
     <div>
       <NavBar />
-
-      {/* TODO: I want to make this resemble a polaroid photograph */}
       <div
         style={{
           display: "flex",
@@ -17,11 +15,14 @@ const HomePage: React.FC = () => {
           padding: "20px",
         }}
       >
-        <img
-          src="/Assets/Images/headshot.jpg"
-          className="headshot"
-          alt="Yuyuan Huang"
-        />
+        <div className="photo">
+          <img
+            src="/Assets/Images/headshot.jpg"
+            className="headshot"
+            alt="Yuyuan Huang"
+          />
+          <p className="photo-caption">me circa 2026!</p>
+        </div>
 
         <div className="pageText">
           {/* TODO: import my own font into this (figure that out?) */}
@@ -31,7 +32,6 @@ const HomePage: React.FC = () => {
             </b>
           </blockquote>
 
-          {/* TODO: make text slide in like powerpoint animations */}
           <blockquote>
             I'm a student at Brown University studying Computer Science (Sc.B) and International and Public Affairs (A.B).
           </blockquote>
