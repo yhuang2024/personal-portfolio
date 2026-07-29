@@ -3,6 +3,7 @@ import '../styles/home.css'
 import NavBar from '../components/NavBar'
 
 // TODO: make accessible with aria labels and whatnot --> check contrast + web dev guidelines
+// TODO: put buttons for github and linkedin at top near name for user experience
 
 const HomePage: React.FC = () => {
   return (
