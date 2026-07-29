@@ -1,17 +1,21 @@
+/* TODO: make page mobile responsive */
 @import url(https://fonts.googleapis.com/css2?family=Lusitana);
 
 * {
     font-family: 'Lusitana', Georgia, serif;
 }
+
 html {
     scroll-behavior: smooth;
     overflow-x: hidden;
 }
+
 hr {
     color: rgb(90,90,90);
     height: 2%;
     width: 100%;
 }
+
 body {
     background-color: white;
     color: rgb(90,90,90);
@@ -21,6 +25,7 @@ body {
     overflow-x: hidden;
     font-size: 18px;
 }
+
 .pageButton {
     border-radius: 0;
     background-color: rgb(255,255,255);
@@ -120,11 +125,20 @@ body {
   font-size: 1rem;
 }
 
+.page-panel h1 {
+  color: #333;
+}
+
 .page-panel h2,
 .page-panel h3 {
+  color: #333;
   margin-top: 0;
 }
 
 .page-panel a {
-  color: inherit;
+  color: #679e6c;
+}
+
+.page-panel a:hover {
+  color: #246229;
 }

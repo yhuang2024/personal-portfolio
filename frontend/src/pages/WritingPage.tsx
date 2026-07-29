@@ -107,7 +107,6 @@ const WritingPage: React.FC = () => {
   return (
     <div>
       <NavBar />
-
       <div>
         <FlipBook pages={pages} />
       </div>

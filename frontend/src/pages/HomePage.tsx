@@ -53,7 +53,7 @@ const HomePage: React.FC = () => {
             >
               Brown Global Research and Consulting
             </a>
-            . I'm also a researcher in the{" "}
+            . I'm also a researcher in Brown's Center for Technological Responsibility (CNTR) within the{" "}
             <a
               href="https://jeffhuang.com/hci/"
               target="_blank"
@@ -67,8 +67,9 @@ const HomePage: React.FC = () => {
 
           <blockquote>
             I am primarily interested in the field of{" "}
-            <b>human-computer interaction</b>. I love learning about and
-            working with{" "}
+            <b>human-computer interaction</b>. I love thinking about human narratives
+            in technology to design better products, create better policy, and, ultimately,
+            tell better stories. Within this field, I primarily work on and enjoy{" "}
             <a
               href="https://github.com/lijune-choi1/gendertracker"
               target="_blank"
