@@ -26,25 +26,6 @@ body {
     font-size: 18px;
 }
 
-.pageButton {
-    border-radius: 0;
-    background-color: rgb(255,255,255);
-    padding: 1% 4%;
-    border: none;
-    color: rgb(0,0,0);
-    font-size: large;
-    border: 1px solid;
-    margin: 1%;
-    box-shadow: 5px 5px 0px black;
-    transition: box-shadow 0.5s ease-in-out;
-}
-
-.pageButton:hover {
-    background-color: rgb(242,242,242);
-    box-shadow: 6px 6px 0px black;
-    cursor: pointer;
-}
-
 #banner {
     display: flex;
     justify-content: end;
@@ -96,8 +77,8 @@ body {
   transform: translate(7px, 7px);
   z-index: -1;
   box-shadow: 0 0 3px rgba(0, 0, 0, 0.14), 5px 5px 0 #eeeae2,
-  10px 10px 0 #e7e2d9,
-  0 8px 20px rgba(0, 0, 0, 0.12);
+    10px 10px 0 #e7e2d9,
+    0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .book::after {

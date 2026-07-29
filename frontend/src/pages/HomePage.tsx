@@ -75,7 +75,7 @@ const HomePage: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              AI and NLP
+              AI
             </a>
             , {" "}
             <a
@@ -162,7 +162,7 @@ const HomePage: React.FC = () => {
                 window.open("https://github.com/yhuang2024", "_blank")
               }
             >
-              Github
+              GitHub
             </button>
           </div>
         </div>

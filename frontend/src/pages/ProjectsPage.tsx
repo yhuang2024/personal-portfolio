@@ -19,6 +19,26 @@ const ProjectsPage: React.FC = () => {
             CSCI 1400 (Generative AI and the Law) class to learn, practice, and summarize cases
             using the Socratic method. Used by 300+ students at Brown University.
           </blockquote>
+
+          <div
+            className="button-container"
+            onClick={(event) => event.stopPropagation()}
+            onPointerDown={(event) => event.stopPropagation()}
+          >
+            <button
+              className="buttons"
+              onClick={(event) => {
+                event.stopPropagation()
+                window.open(
+                  "https://lexfactor.cs.brown.edu/",
+                  "_blank"
+                )
+              }
+            }
+            >
+              Website
+            </button>
+          </div>
         </>
       ),
     },
@@ -69,7 +89,7 @@ const ProjectsPage: React.FC = () => {
                 window.open("https://github.com/yhuang2024/nycha-dashboard", "_blank")
               }
             >
-              Github
+              GitHub
             </button>
           </div>
         </>

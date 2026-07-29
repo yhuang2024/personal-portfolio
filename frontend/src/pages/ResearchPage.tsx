@@ -7,6 +7,23 @@ const ResearchPage: React.FC = () => {
   const [flippedIndex, setFlippedIndex] = useState<number | null>(null)
   const slides = [
     {
+      title: "Safety, Shields, and Suicide Prevention: Benchmarking Liability for Chatbot Relationships and the Case for Human Handoff",
+      content: (
+        <>
+          <blockquote>
+            Designed a two-phase human handoff system for AI chatbots to 
+            address ethical and legal challenges in the detection of suicidal 
+            ideation. Wrote a legal paper analyzing product liability, 
+            insurance, and crisis intervention frameworks, arguing that 
+            human handoffs should become an industry standard to better protect 
+            user safety and company liability. Presented at Brown University's 12th
+            Annual Summer Undergraduate Computer Science Research Symposium. Forthcoming in 
+            Marquette University Law Review (2027).
+          </blockquote>
+        </>
+      ),
+    },
+    {
       title: "AI Usage For Therapeutic Support and its Landscape of Accountability",
       content: (
         <>
@@ -33,7 +50,7 @@ const ResearchPage: React.FC = () => {
                 )
               }}
             >
-              Paper preprint
+              Paper Preprint
             </button>
           </div>
         </>
@@ -74,7 +91,7 @@ const ResearchPage: React.FC = () => {
                 window.open("https://github.com/jinholee17/airesNLP", "_blank")
               }}
             >
-              Github
+              GitHub
             </button>
           </div>
         </>
@@ -202,7 +219,7 @@ const ResearchPage: React.FC = () => {
                         }`}
                         onClick={flipCard}
                       >
-                        
+
                       <div className="front-content">
                           <h2>{slide.title}</h2>
                         </div>

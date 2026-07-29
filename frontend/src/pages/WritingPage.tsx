@@ -65,7 +65,7 @@ const WritingPage: React.FC = () => {
             <a href="https://www.inflectionism.com/18-yuyuan-huang-snake-lips" target="_blank" rel="noopener noreferrer">snake lips</a>, <em>Inflectionist Review</em> (February)
           </li>
           <li>
-            <a href="https://www.amazon.com/dp/B0D5V2GHDB?ref_=pe_93986420_774957520" target="_blank" rel="noopener noreferrer">Swallow</a>, <em>self-published</em> (May)
+            <a href="https://www.amazon.com/dp/B0D5V2GHDB?ref_=pe_93986420_774957520" target="_blank" rel="noopener noreferrer">SWALLOW</a>, <em>self-published</em> (May)
           </li>
         </ul>
       </div>
