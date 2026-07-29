@@ -166,8 +166,36 @@ const HomePage: React.FC = () => {
             >
               writing poetry
             </a>
-            , photography, knitting, language learning (currently working on Swedish and
-            Spanish), and being outdoors.
+            , photography, knitting, language learning, listening to music, and being outdoors. 
+            My all-time favorite book is{" "}
+            <a
+              href="https://www.goodreads.com/book/show/49127718-anxious-people"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link"
+            >
+              Anxious People
+            </a>
+            {" "}by Fredrik Backman and my current favorite poem is{" "}
+            <a
+              href="https://www.thrushpoetryjournal.com/november-2024-kit-evans.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link"
+            >
+              Letters to My Father
+            </a>
+            
+            {" "}by Kit Evans. You can usually catch me listening to{" "}
+            <a
+              href="https://open.spotify.com/album/2B87zXm9bOWvAJdkJBTpzF?si=_B2FLM7lR1Kw8ieQEqpo0A"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link"
+            >
+              Lorde
+            </a>
+            {" "}on repeat while taking public transportation between Boston and Providence.
           </blockquote>
 
           <blockquote>
