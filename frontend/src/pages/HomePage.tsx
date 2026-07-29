@@ -1,7 +1,7 @@
 import React from "react"
 import '../styles/home.css'
 import NavBar from '../components/NavBar'
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaPaperclip} from "react-icons/fa";
 
 // TODO: make accessible with aria labels and whatnot --> check contrast + web dev guidelines
 // TODO: put buttons for github and linkedin at top near name for user experience
@@ -23,7 +23,7 @@ const HomePage: React.FC = () => {
             className="headshot"
             alt="Yuyuan Huang"
           />
-          <p className="photo-caption">me circa 2026!</p>
+          <p className="photo-caption">me circa 2025!</p>
         </div>
 
         <div className="pageText">
@@ -52,6 +52,26 @@ const HomePage: React.FC = () => {
                 >
                   <FaGithub />
                 </a>
+
+                <a
+                  href="mailto:yuyuan_huang@brown.edu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="icon"
+                  aria-label="Email"
+                >
+                  <FaEnvelope />
+                </a>
+
+                <a
+                  href="/Assets/Documents/Huang_Fullstack_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="icon"
+                  aria-label="Resume"
+                >
+                  <FaPaperclip />
+                </a>
               </h2>
             </b>
           </blockquote>
@@ -65,6 +85,7 @@ const HomePage: React.FC = () => {
               href="https://brownspace.io/"
               target="_blank"
               rel="noopener noreferrer"
+              className="link"
             >
               Brown Space Engineering
             </a>{" "}
@@ -73,6 +94,7 @@ const HomePage: React.FC = () => {
               href="https://www.grcglobalgroup.com/brown"
               target="_blank"
               rel="noopener noreferrer"
+              className="link"
             >
               Brown Global Research and Consulting
             </a>
@@ -81,6 +103,7 @@ const HomePage: React.FC = () => {
               href="https://jeffhuang.com/hci/"
               target="_blank"
               rel="noopener noreferrer"
+              className="link"
             >
               Human-Computer Interaction Lab
             </a>
@@ -97,6 +120,7 @@ const HomePage: React.FC = () => {
               href="https://github.com/lijune-choi1/gendertracker"
               target="_blank"
               rel="noopener noreferrer"
+              className="link"
             >
               AI
             </a>
@@ -105,6 +129,7 @@ const HomePage: React.FC = () => {
               href="https://nycha-dashboard.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
+              className="link"
             >
               data visualization
             </a>
@@ -113,6 +138,7 @@ const HomePage: React.FC = () => {
               href="https://github.com/yhuang2024/debatebase"
               target="_blank"
               rel="noopener noreferrer"
+              className="link"
             >
               edtech
             </a>
@@ -122,6 +148,7 @@ const HomePage: React.FC = () => {
               href="https://cs0320.github.io/"
               target="_blank"
               rel="noopener noreferrer"
+              className="link"
             >
               software engineering class
             </a>
@@ -135,6 +162,7 @@ const HomePage: React.FC = () => {
               href="https://www.amazon.com/dp/B0D5V2GHDB?ref_=pe_93986420_774957520"
               target="_blank"
               rel="noopener noreferrer"
+              className="link"
             >
               writing poetry
             </a>
@@ -148,6 +176,7 @@ const HomePage: React.FC = () => {
               href="mailto:yuyuan_huang@brown.edu"
               target="_blank"
               rel="noopener noreferrer"
+              className="link"
             >
               email
             </a>
@@ -160,6 +189,7 @@ const HomePage: React.FC = () => {
               href="/Assets/Documents/Huang_Fullstack_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
+              className="link"
             >
               resume
             </a>
