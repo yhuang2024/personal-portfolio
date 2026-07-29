@@ -1,6 +1,7 @@
 import React from "react"
 import '../styles/home.css'
 import NavBar from '../components/NavBar'
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 // TODO: make accessible with aria labels and whatnot --> check contrast + web dev guidelines
 // TODO: put buttons for github and linkedin at top near name for user experience
@@ -29,10 +30,31 @@ const HomePage: React.FC = () => {
           {/* TODO: import my own font into this (figure that out?) */}
           <blockquote>
             <b>
-              <h2>Hi, I'm Yuyuan!</h2>
+              <h2 className="intro-heading">
+                <span className="typing-text">Hi, I'm Yuyuan!</span>
+                
+                <a
+                  href="https://www.linkedin.com/in/yuyuan-huang/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="icon"
+                  aria-label="LinkedIn"
+                >
+                  <FaLinkedin />
+                </a>
+                
+                <a
+                  href="https://github.com/yhuang2024"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="icon"
+                  aria-label="GitHub"
+                >
+                  <FaGithub />
+                </a>
+              </h2>
             </b>
           </blockquote>
-
           <blockquote>
             I'm a student at Brown University studying Computer Science (Sc.B) and International and Public Affairs (A.B).
           </blockquote>
@@ -143,29 +165,6 @@ const HomePage: React.FC = () => {
             </a>
             .
           </blockquote>
-
-          <div className="button-container">
-            <button
-              className="buttons"
-              onClick={() =>
-                window.open(
-                  "https://www.linkedin.com/in/yuyuan-huang/",
-                  "_blank"
-                )
-              }
-            >
-              LinkedIn
-            </button>
-
-            <button
-              className="buttons"
-              onClick={() =>
-                window.open("https://github.com/yhuang2024", "_blank")
-              }
-            >
-              GitHub
-            </button>
-          </div>
         </div>
       </div>
     </div>
