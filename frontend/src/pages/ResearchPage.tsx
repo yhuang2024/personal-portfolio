@@ -2,6 +2,8 @@ import React, { useState } from "react"
 import '../styles/research.css'
 import NavBar from '../components/NavBar'
 
+//TODO: alt links
+
 const ResearchPage: React.FC = () => {
   const [currentIndex, setCurrentIndex] = useState(0)
   const [flippedIndex, setFlippedIndex] = useState<number | null>(null)

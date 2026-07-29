@@ -3,6 +3,7 @@ import '../styles/projects.css'
 import NavBar from '../components/NavBar'
 
 //TODO: put images back in
+//TODO: alt links
 
 const ProjectsPage: React.FC = () => {
   const [currentIndex, setCurrentIndex] = useState(0)
