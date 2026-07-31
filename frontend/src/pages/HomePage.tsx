@@ -76,7 +76,7 @@ const HomePage: React.FC = () => {
             </b>
           </blockquote>
           <blockquote>
-            I'm a student at Brown University studying Computer Science (Sc.B) and International and Public Affairs (A.B).
+            I'm a student at Brown University studying Computer Science and International and Public Affairs (Public Policy).
           </blockquote>
 
           <blockquote>
