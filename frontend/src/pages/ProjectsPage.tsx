@@ -57,7 +57,7 @@ const ProjectsPage: React.FC = () => {
       ),
     },
     {
-      title: "Warning: No Service - An Analysis and Visualization of Unequal Social Service Distribution Within the New York City Housing Authority (NYCHA)",
+      title: "NYCHA Data Dashboard",
       image: "/Assets/Images/nycha.png",
       content: (
         <>

@@ -1,10 +1,9 @@
 import React from "react"
 import '../styles/home.css'
 import NavBar from '../components/NavBar'
-import { FaGithub, FaLinkedin, FaEnvelope, FaPaperclip} from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaPaperclip} from "react-icons/fa"
 
 // TODO: make accessible with aria labels and whatnot --> check contrast + web dev guidelines
-// TODO: put buttons for github and linkedin at top near name for user experience
 
 const HomePage: React.FC = () => {
   return (
@@ -76,7 +75,7 @@ const HomePage: React.FC = () => {
             </b>
           </blockquote>
           <blockquote>
-            I'm a student at Brown University studying Computer Science and International and Public Affairs (Public Policy).
+            I'm a student at Brown University studying Computer Science and International and Public Affairs (Public Policy Track).
           </blockquote>
 
           <blockquote>
@@ -176,17 +175,17 @@ const HomePage: React.FC = () => {
             >
               Anxious People
             </a>
-            {" "}by Fredrik Backman and my current favorite poem is{" "}
+            {" "}by Fredrik Backman and my current favorite piece of writing is{" "}
             <a
-              href="https://www.thrushpoetryjournal.com/november-2024-kit-evans.html"
+              href="https://www.triangle.house/hanif-abdurraqib-on-seatbelts-and-sunsets"
               target="_blank"
               rel="noopener noreferrer"
               className="link"
             >
-              Letters to My Father
+              On Seatbelts and Sunsets
             </a>
             
-            {" "}by Kit Evans. You can usually catch me listening to{" "}
+            {" "}by Hanif Abdurraqib. You can usually catch me listening to{" "}
             <a
               href="https://open.spotify.com/album/2B87zXm9bOWvAJdkJBTpzF?si=_B2FLM7lR1Kw8ieQEqpo0A"
               target="_blank"
@@ -195,7 +194,7 @@ const HomePage: React.FC = () => {
             >
               Lorde
             </a>
-            {" "}on repeat while taking public transportation between Boston and Providence.
+            {" "}on repeat while I'm on the train between Boston and Providence.
           </blockquote>
 
           <blockquote>
