@@ -22,7 +22,7 @@ const HomePage: React.FC = () => {
             className="headshot"
             alt="Yuyuan Huang"
           />
-          <p className="photo-caption">me circa 2025!</p>
+          <p className="photo-caption">me circa 2026!</p>
         </div>
 
         <div className="pageText">
@@ -75,7 +75,7 @@ const HomePage: React.FC = () => {
             </b>
           </blockquote>
           <blockquote>
-            I'm a student at Brown University studying Computer Science and International and Public Affairs (Public Policy Track).
+            I'm a student at Brown University studying Computer Science and International and Public Affairs on the Public Policy track.
           </blockquote>
 
           <blockquote>
@@ -165,7 +165,7 @@ const HomePage: React.FC = () => {
             >
               writing poetry
             </a>
-            , photography, knitting, language learning, listening to music, and being outdoors. 
+            , photography, tinkering/crafting, language learning, listening to music, and being outdoors. 
             My all-time favorite book is{" "}
             <a
               href="https://www.goodreads.com/book/show/49127718-anxious-people"

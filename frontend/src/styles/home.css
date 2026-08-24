@@ -1,5 +1,10 @@
 @import url(https://fonts.googleapis.com/css2?family=Lusitana);
 
+@font-face {
+  font-family: myFont;
+  src: url(Assets/myfont.ttf) format('truetype');
+}
+
 * {
     font-family: 'Lusitana', Georgia, serif;
 }
@@ -36,17 +41,18 @@ body {
 .intro-heading {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 8px;
     margin: 0;
 }
 
 .typing-text {
+    font-family: myFont;
     display: inline-block;
     overflow: hidden;
     white-space: nowrap;
     border-right: .15em solid #679E6C;
     animation:
-        typing 4s steps(40, end),
+        typing 4s steps(40, end) forwards,
         blink-caret .75s step-end infinite;
     color: rgb(70,70,70)
 }
@@ -56,9 +62,9 @@ body {
     align-items: center;
     justify-content: center;
     color: #679E6C;
-    font-size: 1.6rem;
-    transition: color 0.25s ease,
-                transform 0.25s ease;
+    font-size: 1.8rem;
+    transition: color 0.25s,
+                transform 0.25s;
 }
 
 .icon:hover {
@@ -68,7 +74,7 @@ body {
 
 @keyframes typing {
   from { width: 0 }
-  to { width: 11ch }
+  to { width: 10ch }
 }
 
 @keyframes blink-caret {
