@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: myFont;
-  src: url(Assets/myfont.ttf) format('truetype');
+  src: url('/Assets/myfont.ttf') format('truetype');
 }
 
 * {
@@ -74,7 +74,7 @@ body {
 
 @keyframes typing {
   from { width: 0 }
-  to { width: 10ch }
+  to { width: 7.5ch }
 }
 
 @keyframes blink-caret {
