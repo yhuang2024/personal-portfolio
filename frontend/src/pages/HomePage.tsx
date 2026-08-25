@@ -26,7 +26,6 @@ const HomePage: React.FC = () => {
         </div>
 
         <div className="pageText">
-          {/* TODO: import my own font into this (figure that out?) */}
           <blockquote>
             <b>
               <h2 className="intro-heading">
@@ -165,7 +164,8 @@ const HomePage: React.FC = () => {
             >
               writing poetry
             </a>
-            , photography, tinkering/crafting, language learning, listening to music, and being outdoors. 
+            , photography, tinkering/crafting, language learning, listening to music, 
+            font design (intro and logo are in a font based off my handwriting!) and being outdoors. 
             My all-time favorite book is{" "}
             <a
               href="https://www.goodreads.com/book/show/49127718-anxious-people"
