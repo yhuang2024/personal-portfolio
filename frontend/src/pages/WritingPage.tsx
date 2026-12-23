@@ -15,10 +15,11 @@ const WritingPage: React.FC = () => {
         <h3>2023................................................3</h3>
         <h3>2024...............................................4</h3>
         <h3>2025................................................5</h3>
+        <h3>2026................................................6</h3>
         <h1>                                                        </h1>
         <h2>Academic</h2>
-        <h3>CS..................................................6</h3>
-        <h3>Literature.....................................7</h3>
+        <h3>CS..................................................7</h3>
+        <h3>Literature.....................................8</h3>
       </div>
     ),
 
@@ -84,11 +85,30 @@ const WritingPage: React.FC = () => {
 
     (
       <div className="page-panel">
+        <h3>2026</h3>
+        <ul>
+          <li>
+            <a href="https://www.thimblelitmag.com/2025/01/28/fossil/" target="_blank" rel="noopener noreferrer">Balsa</a>, <em>VISIONS Literary Magazine</em> (December)
+          </li>
+        </ul>
+                <ul>
+          <li>
+            <a href="https://www.thimblelitmag.com/2025/01/28/fossil/" target="_blank" rel="noopener noreferrer">narcissus</a>, <em>VISIONS Literary Magazine</em> (December)
+          </li>
+        </ul>
+      </div>
+    ),
+
+    (
+      <div className="page-panel">
         <h2>Academic</h2>
         <h3>Computer Science</h3>
         <ul>
           <li>
             <a href="/Assets/Documents/AI_Accountability_Paper.pdf" target="_blank" rel="noopener noreferrer">AI Usage For Therapeutic Support and its Landscape of Accountability</a> (December 2025)
+          </li>
+          <li>
+            <a href="https://dl.acm.org/doi/pdf/10.1145/3785651" target="_blank" rel="noopener noreferrer">Family-Centered AI: Building and Sustaining Connections in Multi-Generational Contexts</a> (October 2026)
           </li>
         </ul>
         <h3>Literature</h3>

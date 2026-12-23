@@ -9,7 +9,45 @@ const ResearchPage: React.FC = () => {
   const [flippedIndex, setFlippedIndex] = useState<number | null>(null)
   const slides = [
     {
-      title: "Safety, Shields, and Suicide Prevention: Benchmarking Liability for Chatbot Relationships and the Case for Human Handoff",
+      title: "Family-Centered AI: Building and Sustaining Connections in Multi-Generational Contexts",
+      content: (
+        <>
+          <blockquote>
+            The rise of artificial intelligence (AI) has led to a number of questions regarding AI’s impact on relationships and the 
+            renegotiation of roles, responsibilities, and authority within family settings. Different members of a family may engage 
+            with AI systems at different levels, for different purposes, and with different frequencies. Younger family members may 
+            have consistent interaction with AI in educational settings, whereas older family members who are retired or working with 
+            technology less often may have little to no interactions with AI. Additionally, at a time when younger family members 
+            (children and grandchildren) are growing up surrounded by AI technology while older members (parents and grandparents) are 
+            not, the nature of family dynamics and opinions around the adoption of AI technology remain underexplored. We define Family-Centered 
+            AI as an approach that emphasizes and uplifts existing relationships within the family unit as a whole, while also seeking to address 
+            and satisfy the needs of individual members. This work contributes to conceptualizing and defining Family-Centered AI and examining AI’s 
+            nuanced impacts on family units and individual members across contexts and use cases.
+          </blockquote>
+
+          <div
+            className="button-container"
+            onClick={(event) => event.stopPropagation()}
+            onPointerDown={(event) => event.stopPropagation()}
+          >
+            <button
+              className="buttons"
+              onClick={(event) => {
+                event.stopPropagation()
+                window.open(
+                  "https://dl.acm.org/doi/pdf/10.1145/3785651",
+                  "_blank"
+                )
+              }}
+            >
+              Workshop Proceedings
+            </button>
+          </div>
+        </>
+      ),
+    },
+    {
+      title: "Detect, Don’t Treat, Don’t Abandon: The Trilemma of AI Chatbots and the Need for Human Handoff",
       content: (
         <>
           <blockquote>
@@ -20,7 +58,7 @@ const ResearchPage: React.FC = () => {
             human handoffs should become an industry standard to better protect 
             user safety and company liability. Presented at Brown University's 12th
             Annual Summer Undergraduate Computer Science Research Symposium. Forthcoming in 
-            Marquette University Law Review (2027).
+            Rutgers University Computer and Technology Law Journal (2027).
           </blockquote>
         </>
       ),

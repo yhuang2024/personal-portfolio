@@ -74,7 +74,7 @@ const HomePage: React.FC = () => {
             </b>
           </blockquote>
           <blockquote>
-            I'm a student at Brown University studying Computer Science and International and Public Affairs on the Public Policy track.
+            I'm a student at Brown University studying Computer Science and International and Public Affairs on the Policy and Governance track.
           </blockquote>
 
           <blockquote>
@@ -110,10 +110,11 @@ const HomePage: React.FC = () => {
           </blockquote>
 
           <blockquote>
-            I am primarily interested in the field of{" "}
-            <b>human-computer interaction</b>. I love thinking about human narratives
-            in technology to design better products, create better policy, and, ultimately,
-            tell better stories. Within this field, I primarily work on and enjoy{" "}
+            I am primarily interested in the field of{" "} <b>human-computer interaction and sociotechnical systems</b>. 
+            I love thinking about human narratives in technology to design better products, 
+            create better policy, and, ultimately, tell better stories with socially resonsible 
+            computing and computational social science. Within this field, I primarily work on 
+            and enjoy{" "}
             <a
               href="https://github.com/lijune-choi1/gendertracker"
               target="_blank"
@@ -140,8 +141,8 @@ const HomePage: React.FC = () => {
             >
               edtech
             </a>
-            . Outside of class, I'm actively engaged in socially responsible
-            computing research as a joint UTA-STA for a {" "}
+            . I've always loved teaching and community work, so in addition to my technical work,
+            I'm also the head teaching assistant for a {" "}
             <a
               href="https://cs0320.github.io/"
               target="_blank"
@@ -150,12 +151,11 @@ const HomePage: React.FC = () => {
             >
               software engineering class
             </a>
-            , emphasizing safe and sustainable development practices in the CS
-            curriculum at Brown.
+            , emphasizing scalable, sustainable system design.
           </blockquote>
 
           <blockquote>
-            My hobbies include{" "}
+            Outside of Brown, my hobbies include{" "}
             <a
               href="https://www.amazon.com/dp/B0D5V2GHDB?ref_=pe_93986420_774957520"
               target="_blank"
@@ -185,14 +185,14 @@ const HomePage: React.FC = () => {
               On Seatbelts and Sunsets
             </a>
             
-            {" "}by Hanif Abdurraqib. You can usually catch me listening to{" "}
+            {" "}by Hanif Abdurraqib. Currently, you can catch me listening to{" "}
             <a
-              href="https://open.spotify.com/album/2B87zXm9bOWvAJdkJBTpzF?si=_B2FLM7lR1Kw8ieQEqpo0A"
+              href="https://open.spotify.com/album/1qSS0T6Ffrb3rFVpizzOuk?si=K3cveL5STSCMYT0mXKjfsQ"
               target="_blank"
               rel="noopener noreferrer"
               className="link"
             >
-              Lorde
+              underscores
             </a>
             {" "}on repeat while I'm on the train between Boston and Providence.
           </blockquote>
